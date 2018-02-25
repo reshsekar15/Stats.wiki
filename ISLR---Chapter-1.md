@@ -7,6 +7,7 @@ Why?
 >Understand how X influences Y
 
 ## Most statistical methods are parametric or non-parametric
-* one
-+ two
-- three
+> Parametric
+  * Make assumption about pattern or shape (eg; Linear model)
+  * Train data to find parameters
+
