@@ -33,3 +33,19 @@ Why?
 > rather than by true properties of the unknown function f
 
 ## Bias-Variance trade-off
+>For each of parts (a) through (d), indicate whether we would generally
+>expect the performance of a flexible statistical learning method to be
+>better or worse than an inflexible method. Justify your answer.
+>(a) The sample size n is extremely large, and the number of predictors
+>p is small.
+>* Performance of an flexible method would be higher and more accurate than a inflexible method. We have more data 
+> points that would help build an accurate flexible model 
+>(b) The number of predictors p is extremely large, and the number
+>of observations n is small.
+>* An inflexible model would be accurate. We have too few data points and must make assumptions about the 
+> structure of our data. Given that our assumption is accurate, we could find f by estimating coefficients for our > predictors.
+>(c) The relationship between the predictors and response is highly
+>non-linear.
+>* Inflexible method would be more accurate. 
+>(d) The variance of the error terms, i.e. σ2 = Var(), is extremely
+high
