@@ -20,3 +20,4 @@ Why?
 
 ## An important trade-off to be discussed
 > Linear Regression is less flexible because we're limited to only generating lines or plane surfaces. However, it > highly interpretable. But the more flexible our method becomes, the less interpretable it is.
+> Keeping this in mind, one must choose a selection of models to start with.
