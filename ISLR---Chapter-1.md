@@ -10,5 +10,10 @@ Why?
 > Parametric
 >* Make assumption about pattern or shape (eg; Linear model)
 >* Train data to find parameters. Most common approach to fitting is Ordinary Least Squares.
+>* Reduce the problem to estimating a few parameters. Which works well, even when we have a small dataset.
+>* Nevertheless, we could overfit a lot using parametric methods
 > What is the difference between OLS and MLE?
-
+>
+> Non-parametric
+> Do not make an assumption of the pattern. Therefore, higher chances of accurately defining f.
+> Far more observations required to estimate f
