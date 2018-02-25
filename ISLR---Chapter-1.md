@@ -31,3 +31,5 @@ Why?
 > procedure is working too hard to find patterns in the training data, and
 > may be picking up some patterns that are just caused by random chance
 > rather than by true properties of the unknown function f
+
+## Bias-Variance trade-off
