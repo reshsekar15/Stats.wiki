@@ -7,4 +7,6 @@ Why?
 >Understand how X influences Y
 
 ## Most statistical methods are parametric or non-parametric
-
+* one
++ two
+- three
