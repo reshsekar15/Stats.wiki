@@ -1,10 +1,10 @@
-# What is statistical learning? 
+## What is statistical learning? 
 Making decisions by learning data based on a set of data points.
 Why? 
-### Prediction 
+# Prediction 
 >Predict Y based on X
-### Inference
+# Inference
 >Understand how X influences Y
 
-# Most statistical methods are parametric or non-parametric
+## Most statistical methods are parametric or non-parametric
 
