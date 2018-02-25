@@ -8,6 +8,6 @@ Why?
 
 ## Most statistical methods are parametric or non-parametric
 > Parametric
-  * Make assumption about pattern or shape (eg; Linear model)
-  * Train data to find parameters
+>* Make assumption about pattern or shape (eg; Linear model)
+>* Train data to find parameters
 
