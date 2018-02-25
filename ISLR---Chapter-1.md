@@ -27,4 +27,7 @@ Why?
 > We can choose a model with the lowest mean squared error on training data. But the lowest MSE in training data 
 > wouldn't necessarily mean that we have the lowest MSE in test data. We care about the validity of our future 
 > predictions. Small training MSE but a large test MSE means that we are overfitting our data.This happens when 
-> our method of prediction is too flexible. In that case, our method could be picking up randomness along with the > pattern of training data.
+> our method of prediction is too flexible. This happens because our statistical learning
+> procedure is working too hard to find patterns in the training data, and
+> may be picking up some patterns that are just caused by random chance
+> rather than by true properties of the unknown function f
