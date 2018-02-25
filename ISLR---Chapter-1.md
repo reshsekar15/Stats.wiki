@@ -17,3 +17,6 @@ Why?
 > Non-parametric
 >* Do not make an assumption of the pattern. Therefore, higher chances of accurately defining f.
 >* Far more observations required to estimate f
+
+## An important trade-off to be discussed
+> Linear Regression is less flexible because we're limited to only generating lines or plane surfaces. However, it > highly interpretable. But the more flexible our method becomes, the less interpretable it is.
