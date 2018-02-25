@@ -15,5 +15,5 @@ Why?
 > What is the difference between OLS and MLE?
 >
 > Non-parametric
-> Do not make an assumption of the pattern. Therefore, higher chances of accurately defining f.
-> Far more observations required to estimate f
+> *Do not make an assumption of the pattern. Therefore, higher chances of accurately defining f.
+> *Far more observations required to estimate f
