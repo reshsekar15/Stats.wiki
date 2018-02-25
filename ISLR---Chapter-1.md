@@ -9,5 +9,6 @@ Why?
 ## Most statistical methods are parametric or non-parametric
 > Parametric
 >* Make assumption about pattern or shape (eg; Linear model)
->* Train data to find parameters
+>* Train data to find parameters. Most common approach to fitting is Ordinary Least Squares.
+> What is the difference between OLS and MLE?
 
