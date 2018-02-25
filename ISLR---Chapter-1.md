@@ -26,4 +26,5 @@ Why?
 > Train MSE vs. Test MSE
 > We can choose a model with the lowest mean squared error on training data. But the lowest MSE in training data 
 > wouldn't necessarily mean that we have the lowest MSE in test data. We care about the validity of our future 
-> predictions. Small training MSE but a large test MSE means that we are overfitting our data.
+> predictions. Small training MSE but a large test MSE means that we are overfitting our data.This happens when 
+> our method of prediction is too flexible. In that case, our method could be picking up randomness along with the > pattern of training data.
