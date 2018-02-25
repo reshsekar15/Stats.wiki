@@ -32,7 +32,7 @@ Why?
 > may be picking up some patterns that are just caused by random chance
 > rather than by true properties of the unknown function f
 
-## Bias-Variance trade-off
+## Exercise 1
 >For each of parts (a) through (d), indicate whether we would generally
 >expect the performance of a flexible statistical learning method to be
 >better or worse than an inflexible method. Justify your answer.
