@@ -1,10 +1,10 @@
-### Problem Statement
+## Problem Statement
 > Rey is a Technology consultant. When Rey first moved to Sacramento, she signed a lease in North Natomas, a sub-urban area in Sacramento. All of her friends would make fun of her for living in "soul-sucking" Natomas. But Rey loved living there - she loved that her apartment was bigger and a lot cheaper. She loved that she had a dishwasher and laundry unit inside her apartment. After a long and tiring day at work, Rey could come back to a big bath tub for a warm bubble bath. But Rey loved some places downtown. She went to improv school there and worked downtown too. When her lease was finally up, she had to decide if she wanted to move there or not. Her friends were right; she could have more fun downtown. But was it worth the costs of living there?
 
-### How would you solve the problem? 
+## How would you solve the problem? 
 > If you're anything like Rey, you would take a white-board and start modeling the problem. An interesting question to ask is where Rey would save more. Would she save more in Natomas or downtown? But did savings matter to Rey? Rey was more realistic than that. If she was spending money, it had to be worth it. But how do we calculate what is worth it and what isn't? 
 
-### It's time to hear from Rey
+## It's time to hear from Rey
 > The solution is simple; do my benefits of living downtown outweigh my costs of living downtown? If the answer is no, I would rather stay in Natomas.
 
 ## Important factors to identify for model:
@@ -13,21 +13,31 @@
 > * Benefits that are constant - eg; Dishwasher in Natomas
 > * Benefits of living downtown - eg; Since the gym is closer, I'd go to the gym more
 
-# Constant costs
+### Constant costs
 > * Rent
 > * Parking
 > * Insurance
 > * Utilities
 > * Internet
 
-# Variable costs
+### Variable costs
 > * Food
 > * Shopping
 > * Basic necessities
 
-# Constant benefits
-> * Big house (point: I wouldn't have a big house in downtown; so this would have $0 value if I'm moving)
+### Constant benefits
+> * Big house (point: I wouldn't a large apartment space downtown; so this would have $0 value if I'm moving)
 > * Dishwasher
+> * Laundry
+> * Proximity to work
+> * Improv classes (or any other hobby you follow)
+> * Spa (Who doesn't love spa days?)
+> * Bubble-bath
+> * Library
+
+### Variable benefits
+> * Events downtown
+> * Gym (I could either go or not go the gym)
 > * 
 
 
