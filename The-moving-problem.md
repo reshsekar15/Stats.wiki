@@ -51,9 +51,10 @@ Happy_ratio_of_choice_A > Happy_ratio_of_choice_B
 
 ### Code 
 > For variables, I've used probability distributions to model them. Then I've run over 1000 simulations to calculate my happy quotient. 
+>[check out code here](https://github.com/reshsekar15/Stats/blob/master/Github%2BVersion%2B-%2BThe%2Bmoving%2Bproblem.ipynb)
 
 ### Conclusion
-
+> 
 
 
 
