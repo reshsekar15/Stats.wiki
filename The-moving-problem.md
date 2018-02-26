@@ -38,7 +38,9 @@
 ### Variable benefits
 > * Events downtown
 > * Gym (I could either go or not go the gym)
-> * Savings (This is a big one. Where would Rey save more?!)
+> * Savings (I am identifying where I spend more. But then again, the deciding measure is where I benefit more 
+and I could be spending a lot to make a lot more benefit (If that is the case, I am ignoring my savings which is very important into making my decision.Therefore, I have tied savings into my benefit just to 
+account for it.)
 
 ### Metric of calculation
 > My end goal is to be happy meaning, I should get more utility or experience more benefits out of where I will be, Natomas to downtown. Therefore, I am going to calculate something called the happy ratio. 
