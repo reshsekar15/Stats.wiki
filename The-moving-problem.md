@@ -54,7 +54,9 @@ Happy_ratio_of_choice_A > Happy_ratio_of_choice_B
 >[check out code here](https://github.com/reshsekar15/Stats/blob/master/Github%2BVersion%2B-%2BThe%2Bmoving%2Bproblem.ipynb)
 
 ### Conclusion
-> 
+> I eventually did end up moving downtown because my happy ratio was higher. 
+
+Thanks for reading!
 
 
 
