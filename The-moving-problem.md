@@ -6,10 +6,29 @@
 
 ### It's time to hear from Rey
 > The solution is simple; do my benefits of living downtown outweigh my costs of living downtown? If the answer is no, I would rather stay in Natomas.
-> I had to identify the following: 
+
+## Important factors to identify for model:
 > * Costs that are constant - eg; Rent
 > * Costs that are variable - eg; if i was living in Natomas, I'd have to spend money on Uber to drink but if I were downtown, I could walk
 > * Benefits that are constant - eg; Dishwasher in Natomas
 > * Benefits of living downtown - eg; Since the gym is closer, I'd go to the gym more
+
+# Constant costs
+> * Rent
+> * Parking
+> * Insurance
+> * Utilities
+> * Internet
+
+# Variable costs
+> * Food
+> * Shopping
+> * Basic necessities
+
+# Constant benefits
+> * Big house (point: I wouldn't have a big house in downtown; so this would have $0 value if I'm moving)
+> * Dishwasher
+> * 
+
 
 
