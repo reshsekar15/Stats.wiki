@@ -1,0 +1,15 @@
+### Problem Statement
+> Rey is a Technology consultant. When Rey first moved to Sacramento, she signed a lease in North Natomas, a sub-urban area in Sacramento. All of her friends would make fun of her for living in "soul-sucking" Natomas. But Rey loved living there - she loved that her apartment was bigger and a lot cheaper. She loved that she had a dishwasher and laundry unit inside her apartment. After a long and tiring day at work, Rey could come back to a big bath tub for a warm bubble bath. But Rey loved some places downtown. She went to improv school there and worked downtown too. When her lease was finally up, she had to decide if she wanted to move there or not. Her friends were right; she could have more fun downtown. But was it worth the costs of living there?
+
+### How would you solve the problem? 
+> If you're anything like Rey, you would take a white-board and start modeling the problem. An interesting question to ask is where Rey would save more. Would she save more in Natomas or downtown? But did savings matter to Rey? Rey was more realistic than that. If she was spending money, it had to be worth it. But how do we calculate what is worth it and what isn't? 
+
+### It's time to hear from Rey
+> The solution is simple; do my benefits of living downtown outweigh my costs of living downtown? If the answer is no, I would rather stay in Natomas.
+> I had to identify the following: 
+  * Costs that are constant - eg; Rent
+  * Costs that are variable - eg; if i was living in Natomas, I'd have to spend money on Uber to drink but if I were downtown, I could walk
+  * Benefits that are constant - eg; Dishwasher in Natomas
+  * Benefits of living downtown - eg; Since the gym is closer, I'd go to the gym more
+
+
