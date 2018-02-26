@@ -38,7 +38,19 @@
 ### Variable benefits
 > * Events downtown
 > * Gym (I could either go or not go the gym)
-> * 
+
+### Metric of calculation
+> My end goal is to be happy meaning, I should get more utility or experience more benefits out of where I will be, Natomas to downtown. Therefore, I am going to calculate something called the happy ratio. 
+Happy ratio = Benefits/Costs
+Obviously, I want my happy ratio to be > 1, mathematically speaking. 
+If I am going to compare choices, I need to check if:
+Happy_ratio_of_choice_A > Happy_ratio_of_choice_B 
+
+### Code 
+> [link]
+
+### Conclusion
+
 
 
 
