@@ -97,7 +97,7 @@ when a population isn't highly variant.
 statistical learning approach. What are the advantages of a parametric
 approach to regression or classification (as opposed to a nonparametric
 approach)? What are its disadvantages?
-Parametric approaches make assumptions about the structure of the data.
+>Parametric approaches make assumptions about the structure of the data.
 Non-parametric approaches (deep learning) are more inflexible methods that attempt 
 to fit the data well. 
 Parametric approaches work well when the assumptions about the data are close to being
