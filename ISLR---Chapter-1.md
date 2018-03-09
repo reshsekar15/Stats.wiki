@@ -86,10 +86,24 @@ might be useful.
 a less flexible) approach for regression or classification? Under what
 circumstances might a more flexible approach be preferred to a less
 flexible approach? When might a less flexible approach be preferred?
+> A very flexible method has tendencies to overfit - so it may work on 
+a population that does not have a high variance. However, if the population 
+has a high variance, we lose predictive power with a flexible model.
+With an inflexible model, our squared error might be higher but we can 
+predict a highly variant population decently. So a flexible model is preferred 
+when a population isn't highly variant.
+
 6. Describe the differences between a parametric and a non-parametric
 statistical learning approach. What are the advantages of a parametric
 approach to regression or classification (as opposed to a nonparametric
 approach)? What are its disadvantages?
+Parametric approaches make assumptions about the structure of the data.
+Non-parametric approaches (deep learning) are more inflexible methods that attempt 
+to fit the data well. 
+Parametric approaches work well when the assumptions about the data are close to being
+correct. It's disadvantage is that it doesn't work with data (especially some real-world data)
+where a structure doesn't exist. We might additionally, lose some predictive power by
+making assumptions and using those to build models.
 
 7. The table below provides a training data set containing six observations,
 three predictors, and one qualitative response variable.
